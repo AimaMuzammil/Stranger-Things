@@ -1,0 +1,53 @@
+.episodes-panel {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #000, #1a0000);
+  z-index: 2000;
+  padding: 80px;
+  overflow-y: auto;
+  color: white;
+}
+
+.close-btn {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  background: none;
+  color: red;
+  font-size: 28px;
+  border: none;
+  cursor: pointer;
+}
+
+.season {
+  margin-bottom: 50px;
+}
+
+.episodes-grid {
+  display: grid;grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;justify-items: center; 
+}
+
+.episode-card {
+  width: 220px;
+  text-align: center;font-family: 'Arial', sans-serif;
+}
+
+.episode-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.episode-card h4 {
+  
+  margin-top: 12px;
+    font-size: 18px; 
+    font-weight: bold;
+    color: #fff;
+}
+
+.episode-card p {
+  color: #ff4d4d;margin-top: 6px;
+  font-size: 16px; 
+    font-weight: 600;
+}
